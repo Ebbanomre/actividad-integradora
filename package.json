@@ -1,0 +1,49 @@
+{
+  "name": "cooperativa-carmen",
+  "version": "1.0.0",
+  "private": true,
+  "main": "expo/AppEntry",
+  "scripts": {
+    "start": "expo start",
+    "android": "expo run:android",
+    "web": "expo start --web",
+    "lint": "eslint . --ext .ts,.tsx",
+    "typecheck": "tsc --noEmit",
+    "test": "jest --runInBand",
+    "capture:screenshots": "node scripts/capture-screenshots.mjs",
+    "capture:android": "powershell -ExecutionPolicy Bypass -File scripts/capture-android-screenshots.ps1",
+    "capture:tests": "node scripts/capture-test-output.mjs",
+    "ios": "expo run:ios"
+  },
+  "dependencies": {
+    "@expo/metro-runtime": "~4.0.1",
+    "@react-native-async-storage/async-storage": "1.23.1",
+    "eslint-config-expo": "~8.0.1",
+    "expo": "^52.0.0",
+    "expo-file-system": "~18.0.12",
+    "expo-image-picker": "~16.0.6",
+    "expo-print": "~14.0.3",
+    "expo-sharing": "~13.0.1",
+    "expo-status-bar": "~2.0.0",
+    "react": "18.3.1",
+    "react-dom": "18.3.1",
+    "react-native": "0.76.9",
+    "react-native-safe-area-context": "4.12.0",
+    "react-native-web": "^0.19.13"
+  },
+  "devDependencies": {
+    "@types/jest": "^29.5.14",
+    "@types/react": "~18.3.12",
+    "eslint": "^8.57.1",
+    "jest": "^29.7.0",
+    "jest-expo": "^52.0.5",
+    "playwright": "^1.53.2",
+    "typescript": "~5.3.3"
+  },
+  "jest": {
+    "preset": "jest-expo",
+    "testMatch": [
+      "**/tests/**/*.test.ts"
+    ]
+  }
+}

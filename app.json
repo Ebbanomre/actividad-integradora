@@ -1,0 +1,23 @@
+{
+  "expo": {
+    "name": "Cooperativa Doña Carmen",
+    "slug": "cooperativa-carmen",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "assetBundlePatterns": [
+      "**/*"
+    ],
+    "android": {
+      "package": "com.copilot.cooperativacarmen",
+      "permissions": [
+        "CAMERA",
+        "READ_EXTERNAL_STORAGE",
+        "WRITE_EXTERNAL_STORAGE"
+      ]
+    },
+    "plugins": [
+      "expo-image-picker"
+    ]
+  }
+}
